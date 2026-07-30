@@ -15,7 +15,6 @@
             "name": "CallerService",
             "request": "launch",
             "mainClass": "com.example.caller.CallerService",
-            "projectName": "caller-service",
             "javaExec": "/usr/lib/jvm/java-25-openjdk-amd64/bin/java"
         },
         {
@@ -23,7 +22,6 @@
             "name": "HelloService",
             "request": "launch",
             "mainClass": "com.example.backend.HelloService",
-            "projectName": "backend",
             "javaExec": "/usr/lib/jvm/java-25-openjdk-amd64/bin/java"
         }
     ]
