@@ -6,9 +6,9 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.web.client.RestTemplate;
 
 @SpringBootApplication
-public class CallerServiceApplication {
+public class CallerService {
     public static void main(String[] args) {
-        SpringApplication.run(CallerServiceApplication.class, args);
+        SpringApplication.run(CallerService.class, args);
     }
 
     @Bean

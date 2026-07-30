@@ -4,8 +4,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SimpleSpringBackendApplication {
+public class HelloService {
     public static void main(String[] args) {
-        SpringApplication.run(SimpleSpringBackendApplication.class, args);
+        SpringApplication.run(HelloService.class, args);
     }
 }
