@@ -1,4 +1,12 @@
 {
     "java.compile.nullAnalysis.mode": "automatic",
-    "files.simpleDialog.enable": true
+    "files.simpleDialog.enable": true,
+    "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-amd64",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "/usr/lib/jvm/java-25-openjdk-amd64",
+            "default": true
+        }
+    ]
 }
