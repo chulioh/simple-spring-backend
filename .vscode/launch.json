@@ -12,16 +12,16 @@
         },
         {
             "type": "java",
-            "name": "CallerService",
+            "name": "CallerApplication",
             "request": "launch",
-            "mainClass": "com.example.caller.CallerService",
+            "mainClass": "com.example.caller.CallerApplication",
             "projectName": "caller-service"
         },
         {
             "type": "java",
-            "name": "HelloService",
-            "request": "launch",
-            "mainClass": "com.example.backend.HelloService",
+            "name": "HelloApplication",
+            "request": "launch", 
+            "mainClass": "com.example.backend.HelloApplication",
             "projectName": "backend"
         }
     ]
